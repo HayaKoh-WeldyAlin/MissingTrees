@@ -5,6 +5,7 @@ import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.block.Blocks;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
+import net.minecraft.item.Items;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.text.Text;
@@ -19,12 +20,13 @@ public class ModItemGroups
     public static final ItemGroup MISSING_TREES_TAB = Registry.register(Registries.ITEM_GROUP,
             Identifier.of(net.alminoris.missingtrees.MissingTrees.MOD_ID, "missingtreestab"),
             FabricItemGroup.builder().displayName(Text.translatable("itemgroup.missingtreestab"))
-                    .icon(() -> new ItemStack(Blocks.ACACIA_SAPLING)).entries((displayContext, entries) ->
+                    .icon(() -> new ItemStack(Blocks.FLOWERING_AZALEA)).entries((displayContext, entries) ->
                     {
                         for (String name : WOOD_NAMES)
                         {
                             if (!name.equals("azalea"))
                             {
+                                if (name.equals("apple")) entries.add(Items.APPLE);
                                 entries.add(WOODEN_SAPLINGS.get(name));
                             }
                             else

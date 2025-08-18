@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "missingtrees:block/scots_pine_sapling"
+  }
+}

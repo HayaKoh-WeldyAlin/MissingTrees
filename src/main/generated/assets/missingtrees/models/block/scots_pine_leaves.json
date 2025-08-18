@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "missingtrees:block/scots_pine_leaves"
+  }
+}

@@ -38,16 +38,6 @@ public class ModConfiguredFeatures
                 new LargeOakFoliagePlacer(ConstantIntProvider.create(2), ConstantIntProvider.create(4), 4),
                 new TwoLayersFeatureSize(1, 0, 2)
         ).build());
-
-        register(context, AZALEA_KEY, Feature.TREE, new TreeFeatureConfig.Builder(
-                BlockStateProvider.of(ModBlockSetsHelper.LOGS.get("azalea")),
-                new BendingTrunkPlacer(4, 2, 0, 3, UniformIntProvider.create(1, 2)),
-                new WeightedBlockStateProvider(
-                        DataPool.<BlockState>builder().add(Blocks.AZALEA_LEAVES.getDefaultState(), 3).add(Blocks.FLOWERING_AZALEA_LEAVES.getDefaultState(), 1)
-                ),
-                new RandomSpreadFoliagePlacer(ConstantIntProvider.create(3), ConstantIntProvider.create(0), ConstantIntProvider.create(2), 50),
-                new TwoLayersFeatureSize(1, 0, 1)
-        ).dirtProvider(BlockStateProvider.of(Blocks.ROOTED_DIRT)).forceDirt().build());
     }
 
     public static RegistryKey<ConfiguredFeature<?, ?>> registerKey(String name)

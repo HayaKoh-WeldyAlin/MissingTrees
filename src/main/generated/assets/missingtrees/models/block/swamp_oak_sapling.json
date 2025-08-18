@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "missingtrees:block/swamp_oak_sapling"
+  }
+}

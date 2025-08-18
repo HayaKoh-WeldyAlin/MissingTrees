@@ -16,7 +16,7 @@ import static net.alminoris.missingtrees.item.ModItems.*;
 public class ModBlockSetsHelper
 {
     //"platanus", "pink_lapacho"
-    public static final String[] WOOD_NAMES = new String[] { "azalea", "apple" };
+    public static final String[] WOOD_NAMES = new String[] { "azalea", "apple", "scots_pine", "swamp_oak" };
 
     public static final Dictionary<String, Block> LEAVES = new Hashtable<>()
     {{

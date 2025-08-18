@@ -4,6 +4,7 @@ import net.alminoris.missingtrees.world.ModConfiguredFeatures;
 import net.minecraft.block.SaplingGenerator;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.world.gen.feature.ConfiguredFeature;
+import net.minecraft.world.gen.feature.TreeConfiguredFeatures;
 
 import java.util.Arrays;
 import java.util.Dictionary;
@@ -17,6 +18,8 @@ public class ModSaplingGenerators
     public static final Dictionary<String, RegistryKey<ConfiguredFeature<?, ?>>> keys = new Hashtable<>()
     {{
         put("apple", ModConfiguredFeatures.APPLE_KEY);
+        put("scots_pine", TreeConfiguredFeatures.PINE);
+        put("swamp_oak", TreeConfiguredFeatures.SWAMP_OAK);
     }};
 
     public static final Dictionary<String, SaplingGenerator> saplingGenerators = new Hashtable<>()
