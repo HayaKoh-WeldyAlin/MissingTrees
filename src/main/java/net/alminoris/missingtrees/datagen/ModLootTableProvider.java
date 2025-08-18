@@ -39,7 +39,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider
     @Override
     public void generate()
     {
-        addDrop(ModBlocks.APPLE_FRUIT_LEAVES, leavesOnlyItemDrop(ModBlocks.APPLE_FRUIT_LEAVES, Items.APPLE, 0.0625f));
+        addDrop(ModBlocks.APPLE_FRUIT_LEAVES, leavesOnlyItemDrop(ModBlocks.APPLE_FRUIT_LEAVES, Items.APPLE, 0.25f));
 
         for (String name : ModBlockSetsHelper.WOOD_NAMES)
         {
