@@ -62,8 +62,10 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider
             addDrop(ModBlockSetsHelper.WOODEN_TRAPDOORS.get(name));
             addDrop(ModBlockSetsHelper.WOODEN_BUTTONS.get(name));
             addDrop(ModBlockSetsHelper.WOODEN_PRESSURE_PLATES.get(name));
-            addDrop(ModBlockSetsHelper.WOODEN_SIGNS.get(name), drops(ModBlockSetsHelper.WOODEN_WALL_SIGNS.get(name)));
-            addDrop(ModBlockSetsHelper.WOODEN_HANGING_SIGNS.get(name), drops(ModBlockSetsHelper.WOODEN_WALL_HANGING_SIGNS.get(name)));
+            addDrop(ModBlockSetsHelper.WOODEN_SIGNS.get(name));
+            addDrop(ModBlockSetsHelper.WOODEN_WALL_SIGNS.get(name), drops(ModBlockSetsHelper.WOODEN_SIGNS.get(name)));
+            addDrop(ModBlockSetsHelper.WOODEN_HANGING_SIGNS.get(name));
+            addDrop(ModBlockSetsHelper.WOODEN_WALL_HANGING_SIGNS.get(name), drops(ModBlockSetsHelper.WOODEN_HANGING_SIGNS.get(name)));
 
         }
     }
