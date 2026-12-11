@@ -22,16 +22,24 @@ public class ModSaplingGenerators
         put("swamp_oak", TreeConfiguredFeatures.SWAMP_OAK);
     }};
 
+    public static final Dictionary<String, RegistryKey<ConfiguredFeature<?, ?>>> megaKeys = new Hashtable<>() {{
+        put("scots_pine", ModConfiguredFeatures.MEGA_PINE);
+    }};
+    
     public static final Dictionary<String, SaplingGenerator> saplingGenerators = new Hashtable<>()
     {{
         for(String name : Arrays.stream(WOOD_NAMES).filter(name -> !name.equals("azalea")).toArray(String[]::new))
         {
-            put(name, new SaplingGenerator(name, 0f, Optional.empty(),
+            put(name, new SaplingGenerator(
+                    name,
+                    0f,
                     Optional.empty(),
-                    Optional.of(keys.get(name)),
+                    Optional.ofNullable(megaKeys.get(name)),
+                    Optional.ofNullable(keys.get(name)),
                     Optional.empty(),
                     Optional.empty(),
-                    Optional.empty()));
+                    Optional.empty()
+            ));
         }
     }};
 }
