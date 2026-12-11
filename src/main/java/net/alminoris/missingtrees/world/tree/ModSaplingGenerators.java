@@ -33,8 +33,8 @@ public class ModSaplingGenerators
             put(name, new SaplingGenerator(
                     name,
                     0f,
-                    Optional.empty(),
                     Optional.ofNullable(megaKeys.get(name)),
+                    Optional.empty(),
                     Optional.ofNullable(keys.get(name)),
                     Optional.empty(),
                     Optional.empty(),
