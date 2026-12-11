@@ -22,6 +22,42 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider
     {
         for (String name : WOOD_NAMES)
         {
+            if (!name.equals("azalea"))
+            {
+                getOrCreateTagBuilder(BlockTags.SAPLINGS)
+                        .add(WOODEN_SAPLINGS.get(name));
+            }
+
+            getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
+                    .add(LOGS.get(name))
+                    .add(STRIPPED_LOGS.get(name))
+                    .add(WOODS.get(name))
+                    .add(STRIPPED_WOODS.get(name));
+
+            getOrCreateTagBuilder(BlockTags.PLANKS)
+                    .add(WOODEN_PLANKS.get(name));
+
+            getOrCreateTagBuilder(BlockTags.WOODEN_FENCES)
+                    .add(WOODEN_FENCES.get(name));
+
+            getOrCreateTagBuilder(BlockTags.WOODEN_SLABS)
+                    .add(WOODEN_SLABS.get(name));
+
+            getOrCreateTagBuilder(BlockTags.WOODEN_STAIRS)
+                    .add(WOODEN_STAIRS.get(name));
+
+            getOrCreateTagBuilder(BlockTags.WOODEN_BUTTONS)
+                    .add(WOODEN_BUTTONS.get(name));
+
+            getOrCreateTagBuilder(BlockTags.WOODEN_PRESSURE_PLATES)
+                    .add(WOODEN_PRESSURE_PLATES.get(name));
+
+            getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS)
+                    .add(WOODEN_TRAPDOORS.get(name));
+
+            getOrCreateTagBuilder(BlockTags.WOODEN_DOORS)
+                    .add(WOODEN_DOORS.get(name));
+
             getOrCreateTagBuilder(ItemTags.HANGING_SIGNS)
                     .add(WOODEN_HANGING_SIGN_ITEMS.get(name));
 
