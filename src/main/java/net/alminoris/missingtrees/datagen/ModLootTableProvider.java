@@ -47,7 +47,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider
             {
                 addDrop(ModBlockSetsHelper.WOODEN_SAPLINGS.get(name));
                 addDrop(ModBlockSetsHelper.LEAVES.get(name), leavesDrops(ModBlockSetsHelper.LEAVES.get(name),
-                        ModBlockSetsHelper.WOODEN_SAPLINGS.get(name), 0.0025f));
+                        ModBlockSetsHelper.WOODEN_SAPLINGS.get(name), SAPLING_DROP_CHANCE));
             }
 
             addDrop(ModBlockSetsHelper.LOGS.get(name));
