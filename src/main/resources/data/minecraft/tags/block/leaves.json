@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "missingtrees:apple_leaves",
+    "missingtrees:apple_fruit_leaves",
+    "missingtrees:scots_pine_leaves",
+    "missingtrees:swamp_oak_leaves"
+  ]
+}
