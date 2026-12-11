@@ -24,38 +24,38 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider
         {
             if (!name.equals("azalea"))
             {
-                getOrCreateTagBuilder(BlockTags.SAPLINGS)
+                getOrCreateTagBuilder(ItemTags.SAPLINGS)
                         .add(WOODEN_SAPLINGS.get(name));
             }
 
-            getOrCreateTagBuilder(BlockTags.LOGS_THAT_BURN)
+            getOrCreateTagBuilder(ItemTags.LOGS_THAT_BURN)
                     .add(LOGS.get(name))
                     .add(STRIPPED_LOGS.get(name))
                     .add(WOODS.get(name))
                     .add(STRIPPED_WOODS.get(name));
 
-            getOrCreateTagBuilder(BlockTags.PLANKS)
+            getOrCreateTagBuilder(ItemTags.PLANKS)
                     .add(WOODEN_PLANKS.get(name));
 
-            getOrCreateTagBuilder(BlockTags.WOODEN_FENCES)
+            getOrCreateTagBuilder(ItemTags.WOODEN_FENCES)
                     .add(WOODEN_FENCES.get(name));
 
-            getOrCreateTagBuilder(BlockTags.WOODEN_SLABS)
+            getOrCreateTagBuilder(ItemTags.WOODEN_SLABS)
                     .add(WOODEN_SLABS.get(name));
 
-            getOrCreateTagBuilder(BlockTags.WOODEN_STAIRS)
+            getOrCreateTagBuilder(ItemTags.WOODEN_STAIRS)
                     .add(WOODEN_STAIRS.get(name));
 
-            getOrCreateTagBuilder(BlockTags.WOODEN_BUTTONS)
+            getOrCreateTagBuilder(ItemTags.WOODEN_BUTTONS)
                     .add(WOODEN_BUTTONS.get(name));
 
-            getOrCreateTagBuilder(BlockTags.WOODEN_PRESSURE_PLATES)
+            getOrCreateTagBuilder(ItemTags.WOODEN_PRESSURE_PLATES)
                     .add(WOODEN_PRESSURE_PLATES.get(name));
 
-            getOrCreateTagBuilder(BlockTags.WOODEN_TRAPDOORS)
+            getOrCreateTagBuilder(ItemTags.WOODEN_TRAPDOORS)
                     .add(WOODEN_TRAPDOORS.get(name));
 
-            getOrCreateTagBuilder(BlockTags.WOODEN_DOORS)
+            getOrCreateTagBuilder(ItemTags.WOODEN_DOORS)
                     .add(WOODEN_DOORS.get(name));
 
             getOrCreateTagBuilder(ItemTags.HANGING_SIGNS)
