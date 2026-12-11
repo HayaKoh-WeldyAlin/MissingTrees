@@ -23,7 +23,7 @@ public class ModSaplingGenerators
     }};
 
     public static final Dictionary<String, RegistryKey<ConfiguredFeature<?, ?>>> megaKeys = new Hashtable<>() {{
-        put("scots_pine", ModConfiguredFeatures.MEGA_PINE);
+        put("scots_pine", TreeConfiguredFeatures.MEGA_PINE);
     }};
     
     public static final Dictionary<String, SaplingGenerator> saplingGenerators = new Hashtable<>()
